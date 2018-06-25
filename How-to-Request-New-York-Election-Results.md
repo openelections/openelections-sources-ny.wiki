@@ -8,7 +8,7 @@ Here is the process we follow when asking for precinct-level election results (N
 Here's how the process works for a county:
 
 1. Check the county's website. Usually that means finding the clerk's section or the election commissioners' section. See if they have posted results online. If so, grab those files.
-2. If not, if there's an email address for the clerk or election commissioner, send an email. Here's a template:
+2. If not, if there's an email address for the clerk or election commissioner (see [this list](https://www.elections.ny.gov/NYSBOE/Counties/CountyBoardRoster.pdf), send an email. Here's a template:
 
 ```Hi,
 
